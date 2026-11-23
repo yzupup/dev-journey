@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 相对定位 */
+        .box1 {
+            height: 350px;
+            background-color: aqua;
+        }
+
+        .box-nomal {
+            width: 100px;
+            height: 100px;
+            background-color: purple;
+        }
+        .box-relative {
+            width: 100px;
+            height: 100px;
+            background-color: pink;
+            position: relative;
+            left: 120px;
+            top: 40px;
+        }
+
+        /* 绝对定位 */
+        .box2 {
+            background-color: yellow;
+            height: 350px;
+            margin-bottom: 400px;
+        }
+        .box-absolute {
+            width: 200px;
+            height: 50px;
+            background-color: yellowgreen;
+            position: absolute;
+            left: 100px;
+        }
+        .box-nomal2 {
+            width: 200px;
+            height: 50px;
+            background-color: aqua;
+            position: absolute;
+            left: 300px;
+        }
+        .box-nomal3 {
+            width: 200px;
+            height: 50px;
+            background-color: azure;
+            position: absolute;
+            left: 500px;
+        }
+
+        /* 固定定位 */
+        /* .box3 {
+            height: 350px;
+            background-color: aquamarine;
+        } */
+        .box-fixed {
+            width: 100px;
+            height: 100px;
+            background-color: goldenrod;
+            position: fixed;
+            right: 0px;
+            top: 300px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>相对定位</h1>
+    <div class="box1">
+        <div class="box-nomal"></div>
+        <div class="box-relative"></div>
+        <div class="box-nomal"></div>
+    </div>
+
+    <h1>绝对定位</h1>
+    <div class="box2">
+        <div class="box-nomal2"></div>
+        <div class="box-absolute"></div>
+        <div class="box-nomal3"></div>
+    </div>
+
+        <h1>固定定位</h1>
+    <div class="box3">
+
+        <div class="box-fixed">
+            <p>121231313131313333333333333333333333333333333333333</p>
+        </div>
+
+    </div>
+</body>
+</html>

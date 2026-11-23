@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <title>个人信息卡</title>
+        <style>
+            /* 我想让他居中的，但是不知道使用哪个属性,替换字体的我也不记得 */
+            .tit {
+                color:blue;
+                width:2000px;
+            }
+            .span {
+                width:2000px;
+            }
+            .shuxing {
+               font:Kaiti;
+            }
+
+            div > span {
+                color:aquamarine
+            }
+
+        </style>
+    </head>
+    <body>
+        <div>
+            <!-- 想要整体加上边框，带上颜色和内部也上色 -->
+                <!-- 我想把个人信息卡 放大加粗、居中，没做到 -->
+            <div style="color:aqua;width:200px" >
+                <h2>
+                    <strong>个人信息卡</strong> 
+                </h2>
+            </div>
+            <!-- 想把这一块加上头像做成一个整体，居中显示 -->
+            <span class="ss">
+                <ul class="shuxing">
+                    <li><h4>姓名:</h4></li>
+                    <li><h4>性别:</h4></li>
+                    <li><h4>年龄:</h4></li>
+                    <li><h4>生日:</h4></li>
+                    <!-- 我想做一个超链接跳转，忘记属性了 -->
+                    <li>
+                        <h3>
+                            <a herf="www.baidu.com">联系我</a>
+                        </h3>
+                    </li>
+                </ul>
+            </span>
+            <!-- 忘记头像引用的属性名了，我还想把头像放在列表同行，但是不会 -->
+            <img alt="这是头像" >   
+            <p style="color:red">
+                想要掌握的技能：<br>
+                基础html、css、js、Java、spring boot、spring cloud，想要成为全栈开发工程师!
+            </p>
+        </div>
+    </body>
+</html>
