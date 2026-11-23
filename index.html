@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人信息卡</title>
+
+    <style>
+        /*
+            页面基础样式
+        */
+        body {
+            margin: 0; /* 去掉默认的页面边距 */
+            padding: 40px 20px; /* 添加默认的页面内边距 */
+            background-color: #eef2ff; /* 添加默认的页面背景色 */
+            font-family: "Microsoft YaHei", sans-serif; /* 添加默认的字体 */
+            color: #1f2937;    /* 添加默认的页面文字颜色 */
+        }
+
+        /*
+            卡片容器
+        */
+        .card { /* 卡片容器 */
+            width: 400px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /*
+            顶部横幅
+        */
+        .banner {
+            height: 120px;
+            background: linear-gradient(135deg, #2563eb, #06b6d4);
+        }
+
+        /*
+            头像
+        */
+        .avatar {
+            width: 110px;
+            height: 110px;
+            margin: -55px auto 10px;
+            border: 5px solid #ffffff;
+            border-radius: 50%;
+            background-color: #dbeafe;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        /*
+            卡片内容区域
+        */
+        .content {
+            padding: 0 24px 24px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 10px 0 4px;
+            font-size: 26px;
+        }
+
+        .role {
+            margin: 0 0 14px;
+            color: #64748b;
+            font-size: 15px;
+        }
+
+        .intro {
+            margin-bottom: 20px;
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /*
+            小标题
+        */
+        .section-title {
+            margin: 18px 0 10px;
+            font-size: 16px;
+            text-align: left;
+        }
+
+        /*
+            技能标签
+        */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            padding: 6px 10px;
+            border-radius: 999px;
+            background-color: #e0e7ff;
+            color: #3730a3;
+            font-size: 12px;
+        }
+
+        /*
+            联系方式列表
+        */
+        .contact-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .contact-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 14px;
+        }
+
+        .contact-list li:last-child {
+            border-bottom: none;
+        }
+
+        .contact-list a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /*
+            按钮区域
+        */
+        .actions {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            display: block;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .btn-primary {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .btn-secondary {
+            border: 1px solid #cbd5e1;
+            background-color: #f8fafc;
+            color: #2563eb;
+        }
+
+        /*
+            小屏幕适配
+        */
+        @media (max-width: 440px) {
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <!-- 顶部背景 -->
+        <div class="banner"></div> <!-- 顶部背景 -->
+
+        <!-- 头像 -->
+        <div class="avatar">ZS</div>
+
+        <!-- 卡片内容 -->
+        <div class="content">
+            <h1>张三</h1>
+            <p class="role">Java 初学者 / 前端学习者</p>
+
+            <p class="intro">
+                正在学习编程和网页开发，希望慢慢掌握 HTML、CSS、JavaScript 和 Java。
+            </p>
+
+            <!-- 技能 -->
+            <h2 class="section-title">技能标签</h2>
+            <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Java</span>
+            </div>
+
+                <nav>   <a href="https://www.baidu.com">百度一下</a>
+                 </nav>
