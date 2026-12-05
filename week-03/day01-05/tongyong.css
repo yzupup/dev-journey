@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+:root {
+    /* 颜色 */
+    --main-color:#1e6fd9;
+    --main-color-dark: #1a5fb4;
+    --celan-color:blue;
+    --footer-color:chocolate;
+    --border-color:aliceblue;
+
+    /* 间距 */
+    --spacing-sm:8px;
+    --spacing:16px;
+    --spacing-lg:24px;
+}
+.lanmu:hover {
+    background-color: var(--main-color-dark);
+}
+article:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+h1 {
+    display: inline-flex;
+}
+.lanmu {
+    /* display: inline-block;   */
+    background-color: var(--main-color);
+    color: #fff;   
+    font-family: "黑体";
+    border: 1px solid var(--border-color);
+    font-size: 20px;
+    padding: var(--spacing-sm)  var(--spacing-lg);
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+.dt {
+    /* background-color: brown; */
+    /* width: 400px; */
+    max-width: 400px;
+    width: 100%;
+}
+
+.celan {
+    background-color: var(--celan-color);
+    width: 100px;
+    height: 80px;
+    display: flex;
+
+
+    /* padding:20px;
+    border: 5px solid red;
+    box-sizing: border-box; */
+
+}
+footer{
+    background-color: var(--footer-color);
+}
+
+
+nav {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap: 16px;
+    padding:var(--spacing);
+    background-color: var(--main-color);
+}
+
+.table-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-lg);
+    /* justify-content: space-around; */
+}
+
+.table-group section {
+    flex: 1;
+    min-width: 400px;
+}
+
+.table-group table {
+    width: 100%;
+    background-color: #fff;
+    border-collapse: collapse;
+}
+
+article {
+    background-color: burlywood;
+    max-width: 700px;
+    margin-bottom: var(--spacing);
+    padding: var(--spacing);
+    transition: box-shadow 0.2s;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+article > p {
+    background-color: bisque;
+    max-width: 600px;
+    font-size: 16px;
+    font-family: "kaiti";
+}
+
+
+
+@media(max-width:768px) {
+    /* 窗口宽度小于768px时生效 */
+    nav {
+        flex-direction:column;
+    }
+
+    /* 表格容器取消最小宽度，让表格能缩下来 */
+    .table-group section{
+        min-width: 0;
+    }
+    /* 表格从并排变上下叠 */
+    .table-group {
+        flex-direction: column;
+    }
+
+    /* 表格字号缩小，四列在手机上才放得下 */
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 6px 4px;
+    }
+    .celan {
+        width: 100%;
+    }
+}
