@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>信用嘉峪关</title>
+    <style>
+        .highlight {
+            background-color: #fff3cd;
+        }
+        .error {
+        background: #ffe0e0;
+        color: #b00;
+        }
+    </style>
+    <link rel="stylesheet" href="web.css">
+</head>
+<body>
+    <!-- 页头 -->
+    <header>
+        <div class="head">
+            <img src="./ScreenShot.png" alt="网站log">
+            <h1>信用嘉峪关</h1>
+        </div>
+    </header>    
+    <!-- 主体 -->
+    <main>
+        <!-- 栏目 -->
+        <nav class="rt">
+            <a href="./index.html" class="lanmu">首页</a>
+            <a href="./xydt.html" class="lanmu">信用动态</a> 
+            <a href="./sgs.html" class="lanmu">双公示</a>
+        </nav>
+        
+        <!-- 新闻动态 -->
+        <section>
+            <h2 class="xydt">信用动态</h2>
+            <article aria-labelledby="xydt">
+                <h3>市监局今日对XX企业进行检查</h3>
+                <p>今日..........................</p>
+                <h3>市监局今日对XX企业进行检查</h3>
+                <p>今日..........................</p>
+                <h3>市监局今日对XX企业进行检查</h3>
+                <p>今日..........................</p>
+                <h3>市监局今日对XX企业进行检查</h3>
+                <p>今日..........................</p>
+            </article>
+        </section>
+
+        <!-- 公示表 -->
+        <section>
+            <h2 class="xkcfgs">许可处罚公示</h2>
+            <article aria-labelledby="xkcfgs">
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>相对人名称</th>
+                            <th>相对人代码</th>
+                            <th>文书号</th>
+                            <th>决定日期</th>
+                            <th>内容</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>相对人1</td>
+                            <td>123456789012345678</td>
+                            <td>001</td>
+                            <td>2026-01-01</td>
+                            <td>XXXXXXXXXXXXXX</td>
+                        </tr>
+                        <tr>
+                            <td>相对人2</td>
+                            <td>123456789012345678</td>
+                            <td>002</td>
+                            <td>2026-01-02</td>
+                            <td>XXXXXXXXXXXXXX</td>
+                        </tr>
+                        <tr>
+                            <td>相对人3</td>
+                            <td>123456789012345678</td>
+                            <td>003</td>
+                            <td>2026-01-03</td>
+                            <td>XXXXXXXXXXXXXX</td>
+                        </tr>
+                        <tr>
+                            <td>相对人4</td>
+                            <td>123456789012345678</td>
+                            <td>004</td>
+                            <td>2026-01-04</td>
+                            <td>XXXXXXXXXXXXXX</td>
+                        </tr>
+                        <tr>
+                            <td>相对人5</td>
+                            <td>123456789012345678</td>
+                            <td>005</td>
+                            <td>2026-01-05</td>
+                            <td>XXXXXXXXXXXXXX</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+        </section>
+        <!-- 侧栏 -->
+        <aside>有话我来说</aside>
+
+        <section>
+            <h3>今日嘉峪关</h3>
+            <input type="text" id="credit-code" placeholder="请输入统一社会信用代码">
+            <p id = "summary"></p>
+            <ul id="policy-list">
+                
+            </ul>
+
+        </section>
+
+        <!-- 意见反馈 -->
+        <section>
+            <h3>意见反馈</h3>
+            
+            <form action="htts://www.baidu.com" method="get">
+                <label for="name">名称:</label>
+                <input type="text" name="name"  placeholder="请输入名称">
+                <br>
+                <label for="tel">联系方式:</label>
+                <input type="tel" name="tel" >
+                <br>
+                <label for="email">邮箱:</label>
+                <input type="email" id="email">
+                <br>
+                <label for="sex" name="sex" id="sex">性别:</label>
+                <input type="radio" id="sex1" name="sex" value="man">男
+                <input type="radio" id="sex2" name="sex" value="woman">女
+                <input type="radio" id="sex3" name="sex" value="other">其他
+                <br>
+                <label for="like" name="like" id="like">喜欢的栏目:</label>
+                <br>
+                <input type="checkbox" id="like1" name="like" value="shouye">首页
+                <br>
+                <input type="checkbox" id="like2" name="like" value="shouye">信用动态
+                <br>
+                <input type="checkbox" id="like3" name="like" value="shouye">双公示
+                <br>
+                <input type="checkbox" id="like4" name="like" value="shouye">侧栏
+                <br>
+                <input type="submit" value="提交">
+                <input type="reset" value="重置">
+            </form>
+        </section>
+        
+    
+    
+    </main>
+    <!-- 页脚 -->
+    <footer>
+        <p>版权所有: @Zhaoy &nbsp;&nbsp;&nbsp; <br>
+           联系我们:zhaoy@qq.com
+        </p>
+    </footer>
+    
+
+    <!-- <script src="./policies.js"></script> -->
+
+    <script src="./date.js"></script>
+    <script src="./validate.js"></script>
+    <script src="./render.js"></script>
+</body>
+</html>
